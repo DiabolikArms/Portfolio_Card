@@ -198,7 +198,7 @@
               I'm a backend engineer who works mostly in Java and SQL. I'm one of
               four founding engineers at Vianta, a Germany-based B2B SaaS startup,
               where I own the backend of PLP, a multi-tenant platform for product
-              cost modelling: Java services on SAP CAP, OData APIs, HANA stored
+              cost modelling: Java services, REST and OData APIs, SQL stored
               procedures and the data model behind them.
             </p>
 
@@ -208,7 +208,10 @@
               I graduated from IIT Bhubaneswar in 2025, have two peer-reviewed
               papers, and I'm a 4-star coder on CodeChef. I like systems where
               correctness matters, like money, data and concurrency. My latest
-              project is a <a href="https://github.com/DiabolikArms/payments-ledger" target="_blank" rel="noopener noreferrer">payments ledger API in Java</a>
+              projects are a <a href="https://github.com/DiabolikArms/raft-exchange" target="_blank" rel="noopener noreferrer">trading engine replicated with Raft consensus</a>,
+              written from scratch in Java
+              (<a href="https://raft-exchange.onrender.com" target="_blank" rel="noopener noreferrer">live demo</a>),
+              and a <a href="https://github.com/DiabolikArms/payments-ledger" target="_blank" rel="noopener noreferrer">payments ledger API</a>
               (<a href="https://payments-ledger-m05n.onrender.com" target="_blank" rel="noopener noreferrer">live demo</a>).
             </p>
           </section>
@@ -460,9 +463,9 @@
                 <p class="timeline-text">
                   One of four founding engineers on PLP, a multi-tenant SaaS for
                   product cost modelling, taken from an empty repository to a first
-                  customer demo in 5 months. I own the backend in Java on SAP CAP:
-                  OData v4 services, CDS data models, HANA stored procedures and
-                  complex SQL on SAP HANA Cloud. I also lead our MCP work, the tools
+                  customer demo in 5 months. I own the backend in Java: 80+ REST
+                  and OData endpoints, the data model, 30+ SQL stored procedures,
+                  ERP integration and multi-tenancy. I also lead our MCP work, the tools
                   that let AI agents run costing workflows inside PLP.
                 </p>
               </li>
@@ -603,7 +606,7 @@
 
               <li class="skills-item">
                 <div class="title-wrapper">
-                  <h5 class="h5">SAP CAP and HANA Cloud</h5>
+                  <h5 class="h5">Distributed systems and concurrency</h5>
                   <data value="80">80%</data>
                 </div>
 
@@ -664,10 +667,6 @@
               </li>
 
               <li class="filter-item">
-                <button data-filter-btn>Backend</button>
-              </li>
-
-              <li class="filter-item">
                 <button data-filter-btn>Machine Learning</button>
               </li>
 
@@ -697,10 +696,6 @@
                 </li>
 
                 <li class="select-item">
-                  <button data-select-item>Backend</button>
-                </li>
-
-                <li class="select-item">
                   <button data-select-item>Web development</button>
                 </li>
               </ul>
@@ -710,7 +705,31 @@
               <li
                 class="project-item active"
                 data-filter-item
-                data-category="backend"
+                data-category="web development"
+              >
+                <a href="https://raft-exchange.onrender.com">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="./assets/images/project-11.png"
+                      alt="raft-exchange live demo: five Raft nodes and an order book"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Raft Trading Engine (Java)</h3>
+
+                  <p class="project-category">Web development</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
               >
                 <a href="https://github.com/DiabolikArms/payments-ledger">
                   <figure class="project-img">
@@ -727,7 +746,7 @@
 
                   <h3 class="project-title">Payments Ledger API (Java)</h3>
 
-                  <p class="project-category">Backend</p>
+                  <p class="project-category">Web development</p>
                 </a>
               </li>
 
